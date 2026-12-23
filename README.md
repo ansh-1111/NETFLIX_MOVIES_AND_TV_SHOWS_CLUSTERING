@@ -1,4 +1,4 @@
-# Netflix title clustering and recommendations
+# Netflix Clustering & Recommendations | Python & scikit-learn
 
 **Python · scikit-learn · Natural language processing · Unsupervised learning**
 
